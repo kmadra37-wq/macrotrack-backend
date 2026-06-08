@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "MacroTrack AI",
+    "slug": "frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "frontend",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+
+    "ios": {
+      "bundleIdentifier": "com.nibblets.frontend",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Scan food and barcodes to log 
+nutrition",
+        "NSMotionUsageDescription": "Count steps to track daily activity"
+      }
+    }
+  }
+}
+   

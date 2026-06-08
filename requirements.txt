@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+motor
+httpx
+google-genai
+# emergentintegrations  # optional LLM fallback; install manually if available
+rapidfuzz
